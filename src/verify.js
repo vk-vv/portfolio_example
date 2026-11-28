@@ -46,9 +46,13 @@ function runVerification() {
   assert(html.includes('https://github.com/vk-vv/perplexity_scorer'), 'perplexity_scorer repo link present');
   assert(html.includes('https://github.com/vk-vv/mini_google'), 'mini_google repo link present');
 
-  // Contact matching GitHub handle
+  // Contact & Certificates
   assert(html.includes('https://github.com/vk-vv'), 'GitHub profile link matches vk-vv');
   assert(html.includes('mailto:vv.xyzw@proton.me'), 'Email contact link present');
+  assert(html.includes('https://www.linkedin.com/in/vedant-kakde-852a72452/'), 'LinkedIn contact link present');
+  assert(html.includes('certificates/HACKTOBERFEST_Vedant_Kakde.pdf'), 'Hacktoberfest certificate link present');
+  assert(html.includes('https://wecodecoders.in/verify/CS30-HGVN65'), 'CodeStar 30 verification link present');
+  assert(fs.existsSync('certificates/HACKTOBERFEST_Vedant_Kakde.pdf'), 'Hacktoberfest certificate PDF exists in repo');
 
   // No placeholder / AI slop strings
   const forbidden = ['Lorem ipsum', 'John Doe', 'passionate learner', 'Staff Frontend', 'Instanced Geometric Canvas'];

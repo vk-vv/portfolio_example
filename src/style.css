@@ -512,6 +512,19 @@ code {
   color: var(--text-muted);
 }
 
+.achievement-link {
+  display: inline-block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.achievement-link:hover {
+  text-decoration: underline;
+}
+
 .achievement-date {
   font-family: var(--font-mono);
   font-size: 0.8rem;
