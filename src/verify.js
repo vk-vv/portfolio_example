@@ -44,6 +44,7 @@ function runVerification() {
   // Projects
   assert(html.includes('https://github.com/vk-vv/llm-pipeline-explorer'), 'llm-pipeline-explorer repo link present');
   assert(html.includes('https://github.com/vk-vv/perplexity_scorer'), 'perplexity_scorer repo link present');
+  assert(html.includes('https://github.com/vk-vv/mini_google'), 'mini_google repo link present');
 
   // Contact matching GitHub handle
   assert(html.includes('https://github.com/vk-vv'), 'GitHub profile link matches vk-vv');
